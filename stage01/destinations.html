@@ -1,11 +1,198 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Destinations - Rehlti.tn</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+ <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
 </head>
 <body>
-    <h1>destination</h1>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg bg-white shadow-sm sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold text-success" href="index.html">🌴 Rehlti.tn</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+          <li class="nav-item"><a class="nav-link active" href="destinations.html">Destinations</a></li>
+          <li class="nav-item"><a class="nav-link" href="programme.html">Programme du jour</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <div class="container my-5 text-center">
+    <h1 class="fw-bold">Nos Destinations ✈️</h1>
+    <p class="text-muted">Découvre 4 destinations incroyables en Tunisie. Choisis ta préférée et vois son programme détaillé.</p>
+    <div class="d-flex flex-wrap justify-content-center gap-2 mt-3">
+      <a href="#douz" class="btn btn-success">🌵 Douz</a>
+      <a href="#djerba" class="btn btn-info text-white">🏖️ Djerba</a>
+      <a href="#tabarka" class="btn btn-success">🌲 Tabarka</a>
+      <a href="#hammamet" class="btn btn-primary">☀️ Hammamet</a>
+    </div>
+  </div>
+
+  <div class="container my-5">
+
+    <!-- ============ DOUZ ============ -->
+    <div id="douz" class="card border-0 shadow rounded-4 overflow-hidden mb-5">
+      <div class="row g-0">
+        <div class="col-md-5">
+          <img src="https://images.unsplash.com/photo-1547234935-80c7145ec969?w=800" class="w-100 h-100" style="object-fit:cover; min-height:280px;" alt="Douz">
+        </div>
+        <div class="col-md-7">
+          <div class="card-body p-4">
+            <span class="badge bg-warning text-dark">Sud - Désert</span>
+            <h3 class="fw-bold mt-2">🌵 Douz - Porte du Sahara</h3>
+            <p class="text-muted">Douz, Kebili - Sud de la Tunisie</p>
+            <p>Découvre le désert du Sahara, balade à dos de chameau dans les dunes, soirée bédouine sous les étoiles et visite de Tozeur et Chott El Jerid.</p>
+            <p class="mb-2">⭐ <b>4.9</b> (320 avis) &nbsp; | &nbsp; ⏱️ <b>1 à 3 jours</b> &nbsp; | &nbsp; 💰 <b>À partir de 45dt</b></p>
+            <p>
+              <span class="badge bg-light text-dark border">🐪 Chameau</span>
+              <span class="badge bg-light text-dark border">🏜️ Dunes</span>
+              <span class="badge bg-light text-dark border">🎶 Soirée bédouine</span>
+            </p>
+            <div class="d-flex gap-2 mt-3">
+              <a href="douz.html" class="btn btn-success">Voir le programme →</a>
+              <a href="https://www.google.com/maps/search/?api=1&query=Douz+Tunisie" target="_blank" class="btn btn-outline-success">📍 Maps</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============ DJERBA ============ -->
+    <div id="djerba" class="card border-0 shadow rounded-4 overflow-hidden mb-5">
+      <div class="row g-0">
+        <div class="col-md-5">
+          <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800" class="w-100 h-100" style="object-fit:cover; min-height:280px;" alt="Djerba">
+        </div>
+        <div class="col-md-7">
+          <div class="card-body p-4">
+            <span class="badge bg-info">Île - Plage</span>
+            <h3 class="fw-bold mt-2">🏖️ Djerba - L'île des rêves</h3>
+            <p class="text-muted">Djerba - Sud-Est de la Tunisie</p>
+            <p>Plages de sable fin, souk de Houmt Souk, street art à Djerbahood, parc aux crocodiles et excursion en bateau à l'île aux Flamants.</p>
+            <p class="mb-2">⭐ <b>4.8</b> (410 avis) &nbsp; | &nbsp; ⏱️ <b>1 à 3 jours</b> &nbsp; | &nbsp; 💰 <b>À partir de 60dt</b></p>
+            <p>
+              <span class="badge bg-light text-dark border">🏖️ Plage</span>
+              <span class="badge bg-light text-dark border">🎨 Djerbahood</span>
+              <span class="badge bg-light text-dark border">🐊 Crocodiles</span>
+            </p>
+            <div class="d-flex gap-2 mt-3">
+              <a href="programme-djerba.html" class="btn btn-info text-white">Voir le programme →</a>
+              <a href="https://www.google.com/maps/search/?api=1&query=Djerba+Tunisie" target="_blank" class="btn btn-outline-info">📍 Maps</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============ TABARKA ============ -->
+    <div id="tabarka" class="card border-0 shadow rounded-4 overflow-hidden mb-5">
+      <div class="row g-0">
+        <div class="col-md-5">
+          <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=800" class="w-100 h-100" style="object-fit:cover; min-height:280px;" alt="Tabarka">
+        </div>
+        <div class="col-md-7">
+          <div class="card-body p-4">
+            <span class="badge bg-success">Nord - Forêt & Mer</span>
+            <h3 class="fw-bold mt-2">🌲 Tabarka - Ain Draham</h3>
+            <p class="text-muted">Tabarka, Jendouba - Nord-Ouest de la Tunisie</p>
+            <p>Forêt de chênes-lièges, randonnée à Ain Draham, les fameuses Aiguilles de Tabarka, fort génois et corail pour les amoureux de la nature.</p>
+            <p class="mb-2">⭐ <b>4.7</b> (280 avis) &nbsp; | &nbsp; ⏱️ <b>1 à 3 jours</b> &nbsp; | &nbsp; 💰 <b>À partir de 50dt</b></p>
+            <p>
+              <span class="badge bg-light text-dark border">🌲 Forêt</span>
+              <span class="badge bg-light text-dark border">🥾 Randonnée</span>
+              <span class="badge bg-light text-dark border">🪨 Aiguilles</span>
+            </p>
+            <div class="d-flex gap-2 mt-3">
+              <a href="programme-tabarka.html" class="btn btn-success">Voir le programme →</a>
+              <a href="https://www.google.com/maps/search/?api=1&query=Tabarka+Tunisie" target="_blank" class="btn btn-outline-success">📍 Maps</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============ HAMMAMET ============ -->
+    <div id="hammamet" class="card border-0 shadow rounded-4 overflow-hidden mb-5">
+      <div class="row g-0">
+        <div class="col-md-5">
+          <img src="https://images.unsplash.com/photo-1519046904884-53103b34b206?w=800" class="w-100 h-100" style="object-fit:cover; min-height:280px;" alt="Hammamet">
+        </div>
+        <div class="col-md-7">
+          <div class="card-body p-4">
+            <span class="badge bg-primary">Nord-Est - Plage</span>
+            <h3 class="fw-bold mt-2">☀️ Hammamet - Nabeul</h3>
+            <p class="text-muted">Hammamet, Nabeul - Nord-Est de la Tunisie</p>
+            <p>Plage, médina de Hammamet, poterie de Nabeul, Carthage Land pour les familles et excursion à Kelibia. La destination parfaite pour un week-end.</p>
+            <p class="mb-2">⭐ <b>4.8</b> (350 avis) &nbsp; | &nbsp; ⏱️ <b>1 à 3 jours</b> &nbsp; | &nbsp; 💰 <b>À partir de 40dt</b></p>
+            <p>
+              <span class="badge bg-light text-dark border">🏖️ Plage</span>
+              <span class="badge bg-light text-dark border">🏺 Poterie</span>
+              <span class="badge bg-light text-dark border">🎢 Carthage Land</span>
+            </p>
+            <div class="d-flex gap-2 mt-3">
+              <a href="programme-hammamet.html" class="btn btn-primary">Voir le programme →</a>
+              <a href="https://www.google.com/maps/search/?api=1&query=Hammamet+Tunisie" target="_blank" class="btn btn-outline-primary">📍 Maps</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============ TABLEAU COMPARAISON ============ -->
+    <h3 class="fw-bold text-center mb-4">Comparaison rapide 📊</h3>
+    <div class="table-responsive">
+      <table class="table table-bordered text-center bg-white rounded">
+        <thead class="table-success">
+          <tr>
+            <th>Destination</th>
+            <th>Type</th>
+            <th>Durée</th>
+            <th>Prix</th>
+            <th>Meilleure période</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td class="fw-bold">🌵 Douz</td><td>Désert</td><td>1 à 3 jours</td><td>45dt+</td><td>Oct - Avr</td></tr>
+          <tr><td class="fw-bold">🏖️ Djerba</td><td>Plage / Île</td><td>1 à 3 jours</td><td>60dt+</td><td>Mai - Oct</td></tr>
+          <tr><td class="fw-bold">🌲 Tabarka</td><td>Forêt / Mer</td><td>1 à 3 jours</td><td>50dt+</td><td>Mar - Nov</td></tr>
+          <tr><td class="fw-bold">☀️ Hammamet</td><td>Plage / Famille</td><td>1 à 3 jours</td><td>40dt+</td><td>Toute l'année</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+  </div>
+
+  
+<!--Mode impression-->
+   <button
+        class="btn rounded-circle btn rounded-circle position-fixed bottom-0 start-0 m-3" 
+        style="width: 50px; height: 50px; background-color: #0a3622; color: white; "
+        onclick="window.print()" 
+        title="Imprimer">
+  <i class="bi bi-printer fs-5"></i>
+</button>
+ <!-- Bouton Retour en haut -->
+   <a href="#top" class="btn rounded-circle btn rounded-circle position-fixed bottom-0 end-0 m-3"
+  style="background-color: #0a3622; color: white; border: none; padding: 10px; width: 50px; height: 50px;"title="Retour en haut"> ▲</a> 
+  <footer class="bg-dark text-white text-center py-4 mt-5">
+    <p class="mb-1 fw-bold">🌴 Rehlti.tn</p>
+    <p class="small text-white-50 mb-0">Découvre la Tunisie, une destination à la fois - 2026</p>
+  </footer>
+  
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
